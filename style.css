@@ -1,0 +1,15 @@
+:root{--grass:#8fd67f;--sky:#bfe6fb;--edge:#f7f7f7;--ink:#1f2433;--primary:#1e2a44;
+--azul:#1f7ae0;--rojo:#e0262f;--verde:#16a34a;--amarillo:#f5cf2a;--naranja:#ff7f11;--morado:#7c3ad6;--rosa:#f27ab3}
+html,body{margin:0;height:100%;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;font-family:system-ui,sans-serif}
+#game{position:relative;height:100dvh;width:100%;background:var(--grass);display:flex;align-items:center;justify-content:center;overflow:hidden}
+#board{width:100%;height:100%;touch-action:none}
+.pill{position:absolute;top:16px;background:rgba(255,255,255,.9);border-radius:999px;padding:8px 20px;font-size:24px;font-weight:900;color:var(--ink);box-shadow:0 4px 12px rgba(0,0,0,.2);pointer-events:none}
+#pop{position:absolute;top:80px;left:50%;font-size:48px;font-weight:900;color:var(--primary);pointer-events:none;opacity:0}
+#pop.show{animation:pop 1s forwards}
+@keyframes pop{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-40px)}}
+#panel{position:absolute;display:flex;flex-direction:column;align-items:center;gap:16px;background:rgba(255,255,255,.96);border-radius:24px;padding:32px 48px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+#panel[hidden]{display:none}
+#stars{font-size:60px}#title{font-size:36px;font-weight:900;color:var(--ink)}#points{font-size:24px;font-weight:700;color:#667}
+#newcolor{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;color:var(--ink)}
+#newcolor .dot{width:40px;height:40px;border-radius:50%;border:4px solid var(--ink);display:inline-block}
+#next{border:0;border-radius:999px;background:var(--primary);color:#fff;font-size:36px;font-weight:700;padding:24px 48px;cursor:pointer}

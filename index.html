@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Aparca los coches de colores</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <div class="pill" id="level" style="left:16px">Nivel 1</div>
+  <div class="pill" id="score" style="left:50%;transform:translateX(-50%)">⭐ 0</div>
+  <div id="pop"></div>
+  <svg id="board" viewBox="0 0 1000 700"></svg>
+  <div id="panel" hidden>
+    <div id="stars"></div>
+    <div id="title"></div>
+    <div id="points"></div>
+    <div id="newcolor"></div>
+    <button id="next"></button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
